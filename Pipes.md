@@ -1,6 +1,6 @@
 Pipes are used to transfer items around.
 
-## Recipe
+## Recipes
 ![Wooden Pipe](http://minecraftrecipedesigner.com/creations/190534.png)
 ![Golden Pipe](http://minecraftrecipedesigner.com/creations/190535.png)
 ![Iron Pipe](http://minecraftrecipedesigner.com/creations/190538.png)
