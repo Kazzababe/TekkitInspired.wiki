@@ -4,7 +4,7 @@ Welcome to the TekkitInspired wiki!
 * [Block Breaker](Block-Breaker)
 * [Mining Well](Mining-Well)
 * [Quarry](Quarry)
-* [Crop-o-matic](test)
+* [Crop-o-matic](Crop-o-matic)
 * [Redstone Timer](test)
 * [Filter](test)
 * [Pipes](test)
