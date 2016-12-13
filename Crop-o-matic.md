@@ -5,3 +5,6 @@ The **Crop-o-matic** will harvest any grown wheat crops, pumpkins, or melons aro
 
 ## Tips
 * It is suggested to have a filter take the seeds out of the Crop-o-matic so that it doesn't fill up and can continuously harvest wheat without interruption.
+
+## How to spawn one in
+> /givemachine cropomatic
