@@ -12,3 +12,6 @@ Once the mining well is provided with fuel, it will begin digging down. Any bloc
 * Coal Block
 * Lava Bucket (does not leave the bucket, will probably change in the future)
 * Blaze Rod
+
+## How to spawn one in
+> /givemachine miningwell
