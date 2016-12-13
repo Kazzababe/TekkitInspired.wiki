@@ -7,4 +7,4 @@ The **Redstone Timer** will rotate 90 degrees at a specific interval defined by 
 You can right click the redstone timer to change it's delay. Each tick on the redstone repeater is a quarter of a second.
 
 ## How to spawn one in
-> /givemachine timer
+> `/givemachine timer`
