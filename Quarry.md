@@ -18,4 +18,4 @@ If the Quarry reaches bedrock or if a piece of it's frame is broken, it will cea
 * Blaze Rod
 
 ## How to spawn one in
-> /givemachine quarry
+> `/givemachine quarry`
