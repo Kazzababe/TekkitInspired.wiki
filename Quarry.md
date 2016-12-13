@@ -16,3 +16,6 @@ If the Quarry reaches bedrock or if a piece of it's frame is broken, it will cea
 * Coal Block
 * Lava Bucket (does not leave the bucket, will probably change in the future)
 * Blaze Rod
+
+## How to spawn one in
+> /givemachine quarry
