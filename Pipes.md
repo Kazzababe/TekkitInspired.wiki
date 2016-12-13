@@ -20,3 +20,6 @@ The below list is sorted from slowest moving to fastest moving.
 
 ## Void Pipe
 Any item that is pumped into a void pipe will be deleted.
+
+## How to spawn one in
+`/givemachine [woodenpipe|goldenpipe|ironpipe|diamondpipe|voidpipe]`
