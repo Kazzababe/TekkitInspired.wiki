@@ -10,3 +10,6 @@ Put items in the filter and if set to whitelist, only items that are in the filt
 
 ## Uses
 * The filter can be used to create a sorting system with pipes.
+
+## How to spawn one in
+> /givemachine filter
