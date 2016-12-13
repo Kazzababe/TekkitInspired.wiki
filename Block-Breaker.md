@@ -8,3 +8,6 @@ Upon receiving a redstone signal, the Block Breaker will break the block directl
 
 ## Example Usages
 * Place facing the cobblestone block of an infinite cobblestone generator along with a redstone timer and you can create an automatic cobblestone generator.
+
+## How to spawn one in
+> /givemachine blockbreaker
