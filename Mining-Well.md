@@ -14,4 +14,4 @@ Once the mining well is provided with fuel, it will begin digging down. Any bloc
 * Blaze Rod
 
 ## How to spawn one in
-> /givemachine miningwell
+> `/givemachine miningwell`
