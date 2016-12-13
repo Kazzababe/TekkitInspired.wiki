@@ -8,4 +8,4 @@ Welcome to the TekkitInspired wiki!
 * [Redstone Timer](Redstone-Timer)
 * [Filter](Filter)
 * [Pipes](Pipes)
-* [World Anchor][World-Anchor]
+* [World Anchor](World-Anchor)
