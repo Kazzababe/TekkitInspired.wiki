@@ -11,8 +11,6 @@ Welcome to the TekkitInspired wiki!
 * [World Anchor](World-Anchor)
 
 ## Commands
-* `/givemachine <machine>`
-
-  > You can find the name of each machine by clicking on them above.
+* `/givemachine <machine> - You can find the name of each machine by clicking on them above.`
 
 ## Permissions
