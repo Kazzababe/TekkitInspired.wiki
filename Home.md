@@ -12,6 +12,6 @@ Welcome to the TekkitInspired wiki!
 
 ## Commands
 * `/givemachine <machine>`
-  You can find the name of each machine by clicking on them above.
+  > You can find the name of each machine by clicking on them above.
 
 ## Permissions
