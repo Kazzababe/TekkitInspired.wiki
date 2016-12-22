@@ -9,3 +9,8 @@ Welcome to the TekkitInspired wiki!
 * [Filter](Filter)
 * [Pipes](Pipes)
 * [World Anchor](World-Anchor)
+
+## Commands
+* `/givemachine <machine>`
+
+## Permissions
