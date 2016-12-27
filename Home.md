@@ -10,6 +10,9 @@ Welcome to the TekkitInspired wiki!
 * [Pipes](Pipes)
 * [World Anchor](World-Anchor)
 
+## Extensions
+* Mining turtles : [Spigot](https://www.spigotmc.org/resources/mining-turtles.33800/)
+
 ## Commands
 * `/givemachine <machine> - You can find the name of each machine by clicking on them above.`
 
